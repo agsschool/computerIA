@@ -1,0 +1,152 @@
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f6f7fb;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+h1, h2, h3 {
+  margin: 0 0 20px 0;
+  font-weight: 600;
+}
+
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #c0a0ff, #9a7aff);
+  color: white;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+.btn {
+  background: white;
+  color: #7c3aed;
+  padding: 12px 24px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: all 0.2s ease;
+  display: inline-block;
+  margin: 5px 0;
+}
+
+.btn:hover {
+  background: #f3e8ff;
+}
+
+.btn.secondary {
+  background: #f6f7fb;
+  color: #7c3aed;
+  margin-left: 10px;
+}
+
+.content {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  border-top: 1px solid #ddd;
+  margin-top: 40px;
+}
+
+/* Admin booking tabl styles */
+main {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+.card {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  margin-bottom: 40px;
+  overflow-x: auto; 
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  min-width: 700px; 
+}
+
+thead {
+  background: #7c3aed;
+  color: white;
+}
+
+th, td {
+  text-align: left;
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+}
+
+tbody tr:hover {
+  background: #f9f7ff;
+  transition: background 0.2s;
+}
+
+#appointments-table {
+  font-size: 14px;
+}
+
+.table-actions button {
+  background: #ef4444;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.table-actions button:hover {
+  background: #dc2626;
+}
+
+/* Centering things on the admin page */
+header, main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header {
+  background: #7c3aed;
+  color: white;
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+
+@media (max-width: 768px) {
+  th, td {
+    padding: 10px 8px;
+  }
+
+  .hero {
+    padding: 60px 15px;
+  }
+
+  .content {
+    padding: 0 15px;
+  }
+}

@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skin & Beauty Clinic</title>
+
+  <script type="module">
+    import './src/style.css';
+  </script>
+</head>
+<body>
+  <header>
+    <div class="container header-flex">
+      <h1 class="logo">Skin & Beauty</h1>
+      <nav class="nav-links">
+        <a href="./index.html">Inicio</a>
+        <div class="dropdown">
+          <button class="dropbtn">Procedimientos ▾</button>
+          <div class="dropdown-content">
+            <a href="./blefaroplastia.html">Blefaroplastia</a>
+            <a href="./ginecomastia.html">Ginecomastia</a>
+            <a href="./lipo-papada.html">Lipo de Papada</a>
+            <a href="./lipoescultura.html">Lipoescultura</a>
+            <a href="./otoplastia.html">Otoplastia</a>
+          </div>
+        </div>
+        <a href="./booking.html" class="btn-primary">Pedir cita</a>
+        <a href="./admin.html" class="btn-primary">Admin</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-content">
+      <h2>Brilla con Confianza</h2>
+      <p>Professional skincare y aesthetic procedures en Costa Rica by Dr. Rafael González y Dra. Bibiana Hoyos.</p>
+      <a href="./booking.html" class="btn-primary">Pedir cita</a>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2>Nuestros Procedimientos</h2>
+      <div class="cards">
+        <div class="card">
+          <div class="card-text">
+            <h3>Blefaroplastia</h3>
+            <p>Elimina mirada cansada y párpados caídos. Abre y refresca tu mirada.</p>
+            <a href="./blefaroplastia.html" class="btn-primary">Ver más</a>
+          </div>
+          <img src="./bleferoplastia.jpg" width="300">
+        </div>
+
+        <div class="card">
+          <div class="card-text">
+            <h3>Ginecomastia</h3>
+            <p>Reducción de pecho para hombres: elimina exceso de tejido y mejora apariencia física.</p>
+            <a href="./ginecomastia.html" class="btn-primary">Ver más</a>
+          </div>
+          <img src="./ginecomastia.jpg" width="300">
+        </div>
+
+        <div class="card">
+          <div class="card-text">
+            <h3>Lipo de Papada</h3>
+            <p>Elimina grasa bajo el mentón, define tu mandíbula y resalta tu perfil.</p>
+            <a href="./lipo-papada.html" class="btn-primary">Ver más</a>
+          </div>
+          <img src="./lipo-papada.jpg" width="300">
+        </div>
+
+        <div class="card">
+          <div class="card-text">
+            <h3>Lipoescultura</h3>
+            <p>Esculpe tu figura removiendo grasa localizada: abdomen, espalda, brazos.</p>
+            <a href="./lipoescultura.html" class="btn-primary">Ver más</a>
+          </div>
+          <img src="./lipoescultura.jpg" width="300">
+        </div>
+
+        <div class="card">
+          <div class="card-text">
+            <h3>Otoplastia</h3>
+            <p>Corrige orejas prominentes para lograr una apariencia más armoniosa.</p>
+            <a href="./otoplastia.html" class="btn-primary">Ver más</a>
+          </div>
+          <img src="./otoplastia.jpg" width="300">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <h2>Sobre Nosotros</h2>
+      <p>
+        En <strong>Skin & Beauty</strong>, nos especializamos en tratamientos estéticos de alto nivel
+        con un cirujano certificado internacionalmente, más de 5.000 pacientes satisfechos, y una
+        misión clara: ayudarte a verte y sentirte genial.
+      </p>
+      <p>
+        Todos los procedimientos están bajo la supervisión del Dr. Rafael González certificaciones
+        incluidas: Board Internacional de Cirugía Cosmética, Miembro de la Sociedad Latinoamericana de
+        Cirugía y Medicina Estética Facial, etc.
+      </p>
+      <img src="./andrew.jpg" width="1000">
+    </div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <div class="container">
+      <h2>Contáctanos</h2>
+      <p>Ubicación: Purdy Motor, Paseo Colón, San José, Costa Rica.</p>
+      <p>Teléfono: 5066 -3168701 · Email: ventas@topsurgery.com</p>
+      <a href="./booking.html" class="btn-primary">Agendar ahora</a>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Skin & Beauty Clinic — Todos los derechos reservados.</p>
+  </footer>
+
+  <!-- Modal -->
+  <div id="procedure-modal" class="modal hidden">
+    <div class="modal-content">
+      <span id="modal-close" class="modal-close">&times;</span>
+      <h2 id="modal-title"></h2>
+      <img id="modal-image" alt="" class="modal-image" />
+      <p id="modal-description"></p>
+      <button id="modal-book" class="book-btn">Agendar cita</button>
+    </div>
+  </div>
+
+  <script type="module" src="./src/landing.js"></script>
+</body>
+</html>

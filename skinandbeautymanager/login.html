@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Login — Skin & Beauty</title>
+  <link rel="stylesheet" href="src/style.css" />
+  <script type="module" src="./src/loginpage.js" defer></script>
+</head>
+<body>
+  <main style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;">
+    <div class="card" style="max-width:400px;text-align:center;">
+      <h2>Admin Login</h2>
+      <form id="login-form">
+        <input id="email" type="email" placeholder="Email" required style="width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #ccc;">
+        <input id="password" type="password" placeholder="Password" required style="width:100%;padding:10px;margin:8px 0;border-radius:8px;border:1px solid #ccc;">
+        <button type="submit" style="background:#7c3aed;color:white;border:none;padding:10px 20px;border-radius:8px;cursor:pointer;margin-top:10px;">Login</button>
+      </form>
+      <p id="login-message" style="margin-top:15px;color:#555;"></p>
+    </div>
+  </main>
+</body>
+</html>

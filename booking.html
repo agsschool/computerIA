@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skin & Beauty — Pedir cita</title>
+  <link rel="stylesheet" href="/src/style.css" />
+
+
+  <script type="module" src="/src/mainBooking.js"></script>
+</head>
+<body>
+  <header>
+    <h1>Skin & Beauty — Pedir una cita</h1>
+  </header>
+
+
+  <main>
+    <form id="booking-form">
+      <label>Nombre completo
+        <input id="client-name" required />
+      </label>
+
+
+      <label>Teléfono
+        <input id="client-phone" required />
+      </label>
+
+
+      <label>Email
+        <input id="client-email" type="email" />
+      </label>
+
+
+      <label>Clínica
+        <select id="clinic-select" required>
+          <option value="">Seleccione una clínica</option>
+        </select>
+      </label>
+
+
+      <label>Procedimiento
+        <select id="procedure-select" required>
+          <option value="">Seleccione un procedimiento</option>
+        </select>
+      </label>
+
+
+      <label>Fecha
+        <input id="date" type="date" required />
+      </label>
+
+
+      <label>Hora
+        <input id="time" type="time" required />
+      </label>
+
+
+      <button type="submit">Pedir cita</button>
+    </form>
+
+
+    <div id="message"></div>
+  </main>
+</body>
+</html>
+
+

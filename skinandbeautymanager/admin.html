@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="src/style.css" />
+
+  <!-- admin page and logout stuff -->
+  <script type="module">
+    import { requireAdminAuth, handleLogout } from "./src/auth.js";
+
+    // Make sure user is logged in
+    requireAdminAuth();
+
+    // logout button stuff
+    document.addEventListener("click", (e) => {
+      if (e.target.id === "logout-btn") handleLogout();
+    });
+  </script>
+
+  <!-- Main admin stuff -->
+  <script type="module" src="./src/admin.js" defer></script>
+</head>
+
+<body>
+  <header class="header">
+    <h1>Admin Dashboard</h1>
+    <nav class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="booking.html">Booking Page</a>
+      <button id="logout-btn" class="logout-btn">Logout</button>
+    </nav>
+  </header>
+
+  <main>
+    <h2>All Bookings</h2>
+
+   
+    <div class="card admin-card">
+      <table id="appt-table">
+        <thead>
+          <tr>
+            <th>Cliente</th>
+            <th>Teléfono</th>
+            <th>Clínica</th>
+            <th>Procedimiento</th>
+            <th>Fecha</th>
+            <th>Hora</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td colspan="7">Loading...</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </main>
+
+  <style>
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 16px;
+      background: white;
+      border-bottom: 1px solid #e5e7eb;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .logout-btn {
+      background: #7c3aed;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s ease;
+    }
+
+    .logout-btn:hover {
+      background: #6d28d9;
+    }
+
+    
+    .admin-card {
+      width: 100%;
+      max-width: 1200px;
+      overflow-x: auto;
+      padding: 20px;
+      box-sizing: border-box;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      min-width: 700px;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 12px 15px;
+      border-bottom: 1px solid #eee;
+    }
+
+    thead {
+      background: #7c3aed;
+      color: white;
+    }
+
+    tbody tr:hover {
+      background: #f9f7ff;
+    }
+  </style>
+</body>
+</html>
